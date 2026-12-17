@@ -30,7 +30,7 @@ for (const page of pages) {
 const papers=JSON.parse(readFileSync(path.join(root,'data/publications.json'),'utf8'));
 assert.equal(papers.length,5);
 for (const [id, status, kind] of [
-  ['live-skill-evolution', 'Under review · ICLR 2027', 'preprint'],
+  ['live-skill-evolution', 'arXiv', 'preprint'],
   ['setupx', 'ICLR 2027', 'preprint'],
   ['workspace-bench', 'NeurIPS 2026 · Poster', 'accepted']
 ]) {
