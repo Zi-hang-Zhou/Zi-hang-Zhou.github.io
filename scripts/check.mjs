@@ -31,14 +31,15 @@ const papers=JSON.parse(readFileSync(path.join(root,'data/publications.json'),'u
 assert.equal(papers.length,5);
 for (const [id, status, kind] of [
   ['live-skill-evolution', 'Under review · ICLR 2027', 'preprint'],
-  ['setupx', 'Under review · ICLR 2027', 'preprint'],
+  ['setupx', 'ICLR 2027', 'preprint'],
   ['workspace-bench', 'NeurIPS 2026 · Poster', 'accepted']
 ]) {
   const paper=papers.find(p=>p.id===id);
   assert.equal(paper.status,status,`${id}: current publication status`);
   assert.equal(paper.kind,kind,`${id}: acceptance distinction`);
   for (const page of ['index.html','publications/index.html']) {
-    assert(readFileSync(path.join(root,page),'utf8').includes(status),`${page}: ${id} status`);
+    const card = readFileSync(path.join(root,page),'utf8').split(`id="${id}"`)[1]?.split('</article>')[0];
+    assert(card?.includes(`>${status}</span>`),`${page}: ${id} status`);
   }
 }
 for (const p of papers) {
