@@ -29,7 +29,7 @@
     "arxiv": "2606.21013",
     "version": "2606.21013v1",
     "authors": ["Jingyi Chai", "Bingyang Zheng", "Xiangrui Liu", "Hao Lu", "Zihang Zhou", "Tianchen Wang", "Kemeng Zhang", "Siheng Chen"],
-    "status": "EMNLP 2026 · Main Conference · Oral",
+    "status": "EMNLP 2026 · Main Conference",
     "kind": "accepted",
     "statusSource": "Author-provided CV, September 2026; acceptance is not stated on the checked arXiv abstract page.",
     "description": "A time-aware evaluation infrastructure for forecasting agents, with a planner–solver–aggregator framework for gathering evidence and producing forecasts.",
